@@ -1,0 +1,38 @@
+:root {
+    --neon-yellow: #ffcc00;
+    --card-bg: #111111;
+}
+
+body { font-family: 'Segoe UI', system-ui, sans-serif; }
+
+.card-tech {
+    background: var(--card-bg);
+    border: 1px solid #333;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.card-tech:hover {
+    border-color: var(--neon-yellow);
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.1);
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.text-accent { color: var(--neon-yellow); }
+
+.btn-link {
+    background: var(--neon-yellow);
+    color: black;
+    font-weight: 700;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px;
+}
